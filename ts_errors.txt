@@ -1,0 +1,80 @@
+App.tsx(656,137): error TS2353: Object literal may only specify known properties, and 'opacity' does not exist in type 'TypographyProps<"p", { component?: "p" | undefined; }>'.
+AuthContext.tsx(4,32): error TS7031: Binding element 'children' implicitly has an 'any' type.
+CurrencyContext.tsx(4,36): error TS7031: Binding element 'children' implicitly has an 'any' type.
+features/audit-logs/AuditLogListPage.tsx(30,84): error TS2339: Property 'entityName' does not exist on type 'AuditLog'.
+features/product-management/ProductDetailViewPage.tsx(321,115): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: { component: ElementType<any, keyof IntrinsicElements>; } & TypographyOwnProps & CommonProps & Omit<any, "p" | ... 112 more ... | "variantMapping">): Element | null', gave the following error.
+    Type '{ maxWidth: number; noWrap: true; overflow: "hidden"; textOverflow: "ellipsis"; }' is not assignable to type 'SxProps<Theme> | undefined'.
+      Types of property 'noWrap' are incompatible.
+        Type 'true' is not assignable to type 'SystemStyleObject<Theme> | CssVariableType | ((theme: Theme) => string | number | SystemStyleObject<Theme>) | undefined'.
+  Overload 2 of 2, '(props: DefaultComponentProps<TypographyTypeMap<{}, "span">>): Element | null', gave the following error.
+    Type '{ maxWidth: number; noWrap: true; overflow: "hidden"; textOverflow: "ellipsis"; }' is not assignable to type 'SxProps<Theme> | undefined'.
+      Types of property 'noWrap' are incompatible.
+        Type 'true' is not assignable to type 'SystemStyleObject<Theme> | CssVariableType | ((theme: Theme) => string | number | SystemStyleObject<Theme>) | undefined'.
+features/product-management/SubcategoryDetailPage.tsx(149,67): error TS2339: Property 'category_id' does not exist on type 'Category'.
+features/product-management/SubcategoryDetailPage.tsx(149,97): error TS2339: Property 'category_id' does not exist on type 'Category'.
+features/product-management/SubcategoryManagement.tsx(116,30): error TS2339: Property 'category_id' does not exist on type 'Category'.
+features/product-management/SubcategoryManagement.tsx(116,55): error TS2339: Property '_id' does not exist on type 'Category'.
+features/product-management/SubcategoryManagement.tsx(162,36): error TS2339: Property 'category_id' does not exist on type 'Category'.
+features/product-management/SubcategoryManagement.tsx(162,65): error TS2339: Property '_id' does not exist on type 'Category'.
+features/product-management/SubcategoryManagement.tsx(168,54): error TS2339: Property 'imagePath' does not exist on type 'Category'.
+features/product-management/SubcategoryManagement.tsx(249,53): error TS2339: Property 'category_id' does not exist on type 'Category'.
+features/product-management/SubcategoryManagement.tsx(249,78): error TS2339: Property '_id' does not exist on type 'Category'.
+features/product-management/SubcategoryManagement.tsx(249,92): error TS2339: Property 'category_id' does not exist on type 'Category'.
+features/product-management/SubcategoryManagement.tsx(249,117): error TS2339: Property '_id' does not exist on type 'Category'.
+features/shop-management/components/InventoryPanel.tsx(254,47): error TS2339: Property 'image' does not exist on type '{ id: any; name: any; category: any; subcategory: any; unit: any; createdOn: string; active: number; status: string; isPacked: boolean; } | { id: any; name: any; category: any; subcategory: any; stock: number; price: number; image: any; status: string; isPacked: boolean; }'.
+  Property 'image' does not exist on type '{ id: any; name: any; category: any; subcategory: any; unit: any; createdOn: string; active: number; status: string; isPacked: boolean; }'.
+features/shop-management/components/InventoryPanel.tsx(280,55): error TS2339: Property 'stock' does not exist on type '{ id: any; name: any; category: any; subcategory: any; unit: any; createdOn: string; active: number; status: string; isPacked: boolean; } | { id: any; name: any; category: any; subcategory: any; stock: number; price: number; image: any; status: string; isPacked: boolean; }'.
+  Property 'stock' does not exist on type '{ id: any; name: any; category: any; subcategory: any; unit: any; createdOn: string; active: number; status: string; isPacked: boolean; }'.
+features/shop-management/components/InventoryPanel.tsx(280,68): error TS2339: Property 'unit' does not exist on type '{ id: any; name: any; category: any; subcategory: any; unit: any; createdOn: string; active: number; status: string; isPacked: boolean; } | { id: any; name: any; category: any; subcategory: any; stock: number; price: number; image: any; status: string; isPacked: boolean; }'.
+  Property 'unit' does not exist on type '{ id: any; name: any; category: any; subcategory: any; stock: number; price: number; image: any; status: string; isPacked: boolean; }'.
+features/shop-management/components/InventoryPanel.tsx(285,56): error TS2339: Property 'price' does not exist on type '{ id: any; name: any; category: any; subcategory: any; unit: any; createdOn: string; active: number; status: string; isPacked: boolean; } | { id: any; name: any; category: any; subcategory: any; stock: number; price: number; image: any; status: string; isPacked: boolean; }'.
+  Property 'price' does not exist on type '{ id: any; name: any; category: any; subcategory: any; unit: any; createdOn: string; active: number; status: string; isPacked: boolean; }'.
+features/shop-management/components/InventoryPanel.tsx(285,90): error TS2339: Property 'price' does not exist on type '{ id: any; name: any; category: any; subcategory: any; unit: any; createdOn: string; active: number; status: string; isPacked: boolean; } | { id: any; name: any; category: any; subcategory: any; stock: number; price: number; image: any; status: string; isPacked: boolean; }'.
+  Property 'price' does not exist on type '{ id: any; name: any; category: any; subcategory: any; unit: any; createdOn: string; active: number; status: string; isPacked: boolean; }'.
+features/shop-management/components/InventoryPanel.tsx(285,111): error TS2339: Property 'createdOn' does not exist on type '{ id: any; name: any; category: any; subcategory: any; unit: any; createdOn: string; active: number; status: string; isPacked: boolean; } | { id: any; name: any; category: any; subcategory: any; stock: number; price: number; image: any; status: string; isPacked: boolean; }'.
+  Property 'createdOn' does not exist on type '{ id: any; name: any; category: any; subcategory: any; stock: number; price: number; image: any; status: string; isPacked: boolean; }'.
+features/shop-management/components/InventoryPanel.tsx(293,39): error TS2339: Property 'active' does not exist on type '{ id: any; name: any; category: any; subcategory: any; unit: any; createdOn: string; active: number; status: string; isPacked: boolean; } | { id: any; name: any; category: any; subcategory: any; stock: number; price: number; image: any; status: string; isPacked: boolean; }'.
+  Property 'active' does not exist on type '{ id: any; name: any; category: any; subcategory: any; stock: number; price: number; image: any; status: string; isPacked: boolean; }'.
+features/shop-management/components/OrdersPanel.tsx(12,19): error TS2307: Cannot find module 'jsPDF' or its corresponding type declarations.
+features/shop-management/components/OrdersPanel.tsx(13,23): error TS2307: Cannot find module 'jspdf-autotable' or its corresponding type declarations.
+features/shop-management/components/OrdersPanel.tsx(256,15): error TS2349: This expression is not callable.
+  No constituent of type 'BuyingViewMode' is callable.
+features/shop-management/components/OrdersPanel.tsx(311,44): error TS7006: Parameter 'acc' implicitly has an 'any' type.
+features/shop-management/components/OrdersPanel.tsx(311,49): error TS7006: Parameter 'curr' implicitly has an 'any' type.
+features/system-settings/components/GeneralSettingsForm.tsx(42,36): error TS2345: Argument of type '(data: GeneralSettings) => void' is not assignable to parameter of type 'SubmitHandler<{ platformName: string; defaultLanguage: string; defaultCurrency: NonNullable<"INR" | "USD" | undefined>; dateFormat: string; timeZone: string; }>'.
+  Types of parameters 'data' and 'data' are incompatible.
+    Property 'supportEmail' is missing in type '{ platformName: string; defaultLanguage: string; defaultCurrency: NonNullable<"INR" | "USD" | undefined>; dateFormat: string; timeZone: string; }' but required in type 'GeneralSettings'.
+features/system-settings/SystemSettingsPage.tsx(148,113): error TS2345: Argument of type '"general"' is not assignable to parameter of type 'never'.
+features/system-settings/SystemSettingsPage.tsx(150,116): error TS2345: Argument of type '"security"' is not assignable to parameter of type 'never'.
+features/system-settings/SystemSettingsPage.tsx(151,127): error TS2345: Argument of type '"notifications"' is not assignable to parameter of type 'never'.
+features/system-settings/SystemSettingsPage.tsx(152,120): error TS2345: Argument of type '"integrations"' is not assignable to parameter of type 'never'.
+features/system-settings/SystemSettingsPage.tsx(168,117): error TS2345: Argument of type '"environment"' is not assignable to parameter of type 'never'.
+features/user-profile/UserProfilePage.tsx(217,18): error TS2739: Type '{ preferences: UserPreferences; onUpdate: UseMutateFunction<UserPreferences, Error, Partial<UserPreferences>, unknown>; isSaving: boolean; }' is missing the following properties from type 'UserPreferencesProps': onDeactivate, isDeactivating
+features/user-roles-management/components/RoleForm.tsx(32,49): error TS2353: Object literal may only specify known properties, and 'permissions' does not exist in type 'AsyncDefaultValues<{ name: string; description: string; }> | { name?: string | undefined; description?: string | undefined; }'.
+features/user-roles-management/components/RoleForm.tsx(35,29): error TS2769: No overload matches this call.
+  Overload 1 of 4, '(names: readonly ("name" | "description")[], defaultValue?: { name?: string | undefined; description?: string | undefined; } | undefined): readonly string[]', gave the following error.
+    Argument of type 'string' is not assignable to parameter of type 'readonly ("name" | "description")[]'.
+  Overload 2 of 4, '(name: "name" | "description", defaultValue?: string | undefined): string', gave the following error.
+    Argument of type '"permissions"' is not assignable to parameter of type '"name" | "description"'.
+  Overload 3 of 4, '(callback: WatchObserver<{ name: string; description: string; }>, defaultValues?: { name?: string | undefined; description?: string | undefined; } | undefined): Subscription', gave the following error.
+    Argument of type 'string' is not assignable to parameter of type 'WatchObserver<{ name: string; description: string; }>'.
+features/user-roles-management/components/RoleForm.tsx(42,9): error TS2353: Object literal may only specify known properties, and 'permissions' does not exist in type '{ name: string; description: string; } | { name?: string | undefined; description?: string | undefined; } | ResetAction<{ name: string; description: string; }>'.
+features/user-roles-management/components/RoleForm.tsx(45,42): error TS2353: Object literal may only specify known properties, and 'permissions' does not exist in type '{ name: string; description: string; } | { name?: string | undefined; description?: string | undefined; } | ResetAction<{ name: string; description: string; }>'.
+features/user-roles-management/components/RoleForm.tsx(60,66): error TS2740: Type 'readonly string[]' is missing the following properties from type 'Record<Module, Action[]>': Dashboard, Settings, "Shop Management", "Product Management", and 3 more.
+features/user-roles-management/components/RoleForm.tsx(80,13): error TS2740: Type 'readonly string[]' is missing the following properties from type 'Record<Module, Action[]>': Dashboard, Settings, "Shop Management", "Product Management", and 3 more.
+features/user-roles-management/components/RoleForm.tsx(81,46): error TS2345: Argument of type '"permissions"' is not assignable to parameter of type '"name" | "description"'.
+features/website-management/components/WhyAdabEditor.tsx(40,40): error TS2345: Argument of type '`storeOwners.${number}.text`' is not assignable to parameter of type '"customers" | "storeOwners" | `customers.${number}` | `customers.${number}.id` | `customers.${number}.description` | `customers.${number}.title` | `customers.${number}.icon` | `storeOwners.${number}` | `storeOwners.${number}.id` | `storeOwners.${number}.description` | `storeOwners.${number}.title` | `storeOwners.${n...'.
+features/website-management/components/WhyAdabEditor.tsx(48,104): error TS2353: Object literal may only specify known properties, and 'text' does not exist in type 'Benefit | Benefit[]'.
+features/website-management/components/WhyAdabEditor.tsx(65,40): error TS2345: Argument of type '`customers.${number}.text`' is not assignable to parameter of type '"customers" | "storeOwners" | `customers.${number}` | `customers.${number}.id` | `customers.${number}.description` | `customers.${number}.title` | `customers.${number}.icon` | `storeOwners.${number}` | `storeOwners.${number}.id` | `storeOwners.${number}.description` | `storeOwners.${number}.title` | `storeOwners.${n...'.
+features/website-management/components/WhyAdabEditor.tsx(73,103): error TS2353: Object literal may only specify known properties, and 'text' does not exist in type 'Benefit | Benefit[]'.
+features/website-management/HomepageSectionsPage.tsx(98,49): error TS2345: Argument of type 'Partial<WebsiteSection>' is not assignable to parameter of type 'Partial<WebsiteSection> & { id: string; }'.
+  Type 'Partial<WebsiteSection>' is not assignable to type '{ id: string; }'.
+    Types of property 'id' are incompatible.
+      Type 'string | undefined' is not assignable to type 'string'.
+        Type 'undefined' is not assignable to type 'string'.
+index.tsx(3,28): error TS7016: Could not find a declaration file for module 'react-dom/client'. 'C:/Users/pc/Desktop/Adab Frontend Code/Adab_Frontend/ADAB-Admin/node_modules/react-dom/client.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/react-dom` if it exists or add a new declaration (.d.ts) file containing `declare module 'react-dom/client';`
+slices/shopProductSlice.ts(295,15): error TS2339: Property 'error' does not exist on type 'WritableDraft<ShopProductState>'.
+UIContext.tsx(4,30): error TS7031: Binding element 'children' implicitly has an 'any' type.
+UserContext.tsx(4,32): error TS7031: Binding element 'children' implicitly has an 'any' type.

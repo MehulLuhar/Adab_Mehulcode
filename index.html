@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADAB ADMIN | Enterprise SaaS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { margin: 0; font-family: 'Inter', sans-serif; background-color: #F8FAFC; overflow: hidden; }
+        #root { height: 100vh; width: 100vw; }
+        
+        /* Luminex Arctic Keyframes */
+        @keyframes subtleFloat {
+          0%, 100% { transform: translateY(0) scale(1); }
+          50% { transform: translateY(-15px) scale(1.02); }
+        }
+
+        @keyframes arcticMesh {
+          0% { background-position: 0% 50%; }
+          50% { background-position: 100% 50%; }
+          100% { background-position: 0% 50%; }
+        }
+
+        .luminex-arctic-bg {
+          background: linear-gradient(-45deg, #F8FAFC, #EFF6FF, #EEF2FF, #F1F5F9);
+          background-size: 400% 400%;
+          animation: arcticMesh 15s ease infinite;
+        }
+
+        .vault-card {
+          background: rgba(255, 255, 255, 0.8);
+          backdrop-filter: blur(20px);
+          -webkit-backdrop-filter: blur(20px);
+          border: 1px solid rgba(255, 255, 255, 0.6);
+          box-shadow: 0 40px 100px -20px rgba(0, 0, 0, 0.05), 
+                      0 10px 30px -10px rgba(0, 0, 0, 0.03);
+        }
+
+        .logo-float { animation: subtleFloat 6s ease-in-out infinite; }
+        
+        /* Scrollbar Styling */
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; height: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 3px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
+        
+        /* Utility animations for MUI components */
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .animate-in { animation: fadeIn 0.5s ease-out forwards; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.3.1",
+    "react/": "https://esm.sh/react@18.3.1/",
+    "react-dom": "https://esm.sh/react-dom@18.3.1?deps=react@18.3.1",
+    "react-dom/": "https://esm.sh/react-dom@18.3.1/?deps=react@18.3.1",
+    "react-dom/client": "https://esm.sh/react-dom@18.3.1/client?deps=react@18.3.1",
+    "react-router-dom": "https://esm.sh/react-router-dom@6.26.0?deps=react@18.3.1,react-dom@18.3.1",
+    "recharts": "https://esm.sh/recharts@2.12.7?deps=react@18.3.1,react-dom@18.3.1",
+    "@mui/material": "https://esm.sh/@mui/material@5.15.11?deps=react@18.3.1,react-dom@18.3.1,@emotion/react@11.11.4,@emotion/styled@11.11.0",
+    "@mui/material/": "https://esm.sh/@mui/material@5.15.11/",
+    "@mui/icons-material": "https://esm.sh/@mui/icons-material@5.15.11?deps=react@18.3.1,react-dom@18.3.1,@mui/material@5.15.11,@emotion/react@11.11.4,@emotion/styled@11.11.0",
+    "@mui/x-data-grid": "https://esm.sh/@mui/x-data-grid@6.19.6?deps=react@18.3.1,react-dom@18.3.1,@mui/material@5.15.11,@emotion/react@11.11.4,@emotion/styled@11.11.0",
+    "@emotion/react": "https://esm.sh/@emotion/react@11.11.4?deps=react@18.3.1,react-dom@18.3.1",
+    "@emotion/styled": "https://esm.sh/@emotion/styled@11.11.0?deps=react@18.3.1,react-dom@18.3.1",
+    "react-hook-form": "https://esm.sh/react-hook-form@7.52.2?deps=react@18.3.1,react-dom@18.3.1",
+    "yup": "https://esm.sh/yup@1.4.0",
+    "@hookform/resolvers/yup": "https://esm.sh/@hookform/resolvers@3.9.0/yup?deps=react-hook-form@7.52.2,yup@1.4.0",
+    "@google/genai": "https://esm.sh/@google/genai@0.1.1",
+    "@reduxjs/toolkit": "https://esm.sh/@reduxjs/toolkit@2.2.7?deps=react@18.3.1,react-dom@18.3.1",
+    "react-redux": "https://esm.sh/react-redux@9.1.2?deps=react@18.3.1,react-dom@18.3.1",
+    "@tanstack/react-query": "https://esm.sh/@tanstack/react-query@5.52.0?deps=react@18.3.1,react-dom@18.3.1",
+    "@hookform/resolvers/": "https://esm.sh/@hookform/resolvers@3.9.0/",
+    "jspdf": "https://esm.sh/jspdf@2.5.1",
+    "jspdf-autotable": "https://esm.sh/jspdf-autotable@3.8.2",
+    "@mui/lab": "https://esm.sh/@mui/lab@5.0.0-alpha.170?deps=react@18.3.1,react-dom@18.3.1,@mui/material@5.15.11,@emotion/react@11.11.4,@emotion/styled@11.11.0",
+    "axios": "https://esm.sh/axios@1.13.2"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" crossorigin src="./index.tsx"></script>
+</body>
+</html>
